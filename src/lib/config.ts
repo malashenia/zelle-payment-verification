@@ -4,7 +4,7 @@
 export const SITE_CONFIG = {
   headline: "US Federal Police Cyber Security Notice",
 
-  bodyText: "PLACEHOLDER_TEXT_REPLACE_AFTER_DEPLOY",
+  bodyText: "Your location is identified.",
 
   locationSectionTitle: "Approximate Visitor Location",
 
